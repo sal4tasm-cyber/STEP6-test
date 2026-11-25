@@ -14,15 +14,15 @@
 
         //バリテーション
         if(!preg_match("/^[ぁ-んァ-ヶーー-龠a-zA-Z\s]+$/",$name)){
-            $errors[] = "名前は日本語または英字のみで入力してください。";
+            $error[] = "名前は日本語または英字のみで入力してください。";
         }if(!preg_match("/^[ぁ-んァ-ヶーー-龠a-zA-Z\s]+$/",$companyName)){
-            $errors[] = "会社名は日本語または英字のみで入力してください。";
+            $error[] = "会社名は日本語または英字のみで入力してください。";
         }if(!filter_var($email,FILTER_VALIDATE_EMAIL)){
-            $errors[] = "メールアドレスは正しい形式で入力してください。";
+            $error[] = "メールアドレスは正しい形式で入力してください。";
         }if(!preg_match("/^[0-9]{1,3}$/",$age)){
-            $errors[] = "年齢は英数字のみで３文字以内にしてください。";
+            $error[] = "年齢は英数字のみで３文字以内にしてください。";
         }if(empty($message)) {
-            $errors[] = "お問い合せ内容を入力してください。";
+            $error[] = "お問い合せ内容を入力してください。";
         }
 
  ?>
@@ -53,9 +53,9 @@
 
     <div class="main-content">
 
-    <?php if (!empty($errors)): ?>
+    <?php if (!empty($error)): ?>
         <!-- エラーがある場合　-->
-         <?php foreach ($errors as $error): ?>
+         <?php foreach ($error as $error): ?>
             <p style="color: red;"><?php echo $error; ?></p>
          <?php endforeach; ?>
          <p><button type="button" onclick="history.back()">戻る</button></p>
@@ -104,7 +104,9 @@
 <?php endif; ?>
     </div>
     </div>
- <div class = "footer">
-    </div>
+
+<footer>
+</footer>
+
 </body>
 </html>

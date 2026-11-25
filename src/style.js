@@ -7,12 +7,6 @@ const email = document.getElementById('email').value;
 const age = document.getElementById('age').value;
 const message = document.getElementById('message').value;
 
-console.log("名前:", name);
-console.log("会社名:", companyName);
-console.log("メアド:", email);
-console.log("年齢:", age);
-console.log("お問い合せ内容:", message);
-
 if(name.trim() === "" || companyName.trim() === "" || email.trim() === "" || age.trim() === "" ||message.trim() === "") {
     alert("必須項目が未入力です。入力内容をご確認ください。");
     e.preventDefault();
@@ -37,9 +31,6 @@ if(!result) {
 
 const colorButton = document.getElementById('checkButton');
 const footer = document.querySelector('footer');
-
-console.log("colorButton:", colorButton);
-console.log("footer:", footer);
 
 const colors = ['blue', 'red', 'yellow', 'gray'];
 
