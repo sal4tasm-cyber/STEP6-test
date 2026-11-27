@@ -10,19 +10,19 @@
         $age = $_POST['age']??'';
         $message = $_POST['message']??'';
 
-        $error = [];
+        $errors = [];
 
         //バリテーション
-        if(!preg_match("/^[ぁ-んァ-ヶーー-龠a-zA-Z\s]+$/",$name)){
-            $error[] = "名前は日本語または英字のみで入力してください。";
-        }if(!preg_match("/^[ぁ-んァ-ヶーー-龠a-zA-Z\s]+$/",$companyName)){
-            $error[] = "会社名は日本語または英字のみで入力してください。";
-        }if(!filter_var($email,FILTER_VALIDATE_EMAIL)){
-            $error[] = "メールアドレスは正しい形式で入力してください。";
-        }if(!preg_match("/^[0-9]{1,3}$/",$age)){
-            $error[] = "年齢は英数字のみで３文字以内にしてください。";
+        if(empty($name)){
+            $errors[] = "お名前を入力してください。";
+        }if(empty($companyName)){
+            $errors[] = "会社名を入力してください。";
+        }if(empty($email)){
+            $errors[] = "メールアドレスを入力してください。";
+        }if(empty($age)){
+            $errors[] = "年齢を入力してください。";
         }if(empty($message)) {
-            $error[] = "お問い合せ内容を入力してください。";
+            $errors[] = "お問い合せ内容を入力してください。";
         }
 
  ?>
@@ -53,9 +53,9 @@
 
     <div class="main-content">
 
-    <?php if (!empty($error)): ?>
+    <?php if (!empty($errors)): ?>
         <!-- エラーがある場合　-->
-         <?php foreach ($error as $error): ?>
+         <?php foreach ($errors as $error): ?>
             <p style="color: red;"><?php echo $error; ?></p>
          <?php endforeach; ?>
          <p><button type="button" onclick="history.back()">戻る</button></p>
@@ -106,6 +106,7 @@
     </div>
 
 <footer>
+   <p style="display: none;">横のボタンを押すとfooderの背景色が変わります</p> 
 </footer>
 
 </body>

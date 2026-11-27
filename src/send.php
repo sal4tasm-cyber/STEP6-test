@@ -8,7 +8,7 @@
     $to = "test@gmail.com";
     $subject = "お問い合わせがありました";
     $body = "お名前: {$name}\n会社名: {$companyName}\nメール: {$email}\n年齢: {$age}\nお問い合わせ内容:\n{$message}";
-    $headers = "From: {email}";
+    $headers = "From: {$email}";
 
     $isSent = mail($to, $subject, $body, $headers);
     ?>
