@@ -37,7 +37,9 @@
 </head>
 <body>
 
+<header>
     <h2>お問い合わせフォーム - 確認画面</h2>
+</header>
 
 <div class="container">
 <div id="sidebar">
@@ -86,7 +88,7 @@
             </tr>
 
             <tr>
-               <th>お問い合せ内容</th>
+               <th>お問い合わせ内容</th>
                <td><?php echo nl2br(htmlspecialchars($message, ENT_QUOTES, 'UTF-8')); ?></td>
             </tr>
         </table>
@@ -106,7 +108,7 @@
     </div>
 
 <footer>
-   <p style="display: none;">横のボタンを押すとfooderの背景色が変わります</p> 
+   <p style="display: none;">横のボタンを押すとfooderの背景色が変わります。</p> 
 </footer>
 
 </body>

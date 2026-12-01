@@ -29,7 +29,7 @@ if(!result) {
 });
 
 
-const colorButton = document.getElementById('checkButton');
+const colorButton = document.querySelector('#checkButton');
 const footer = document.querySelector('footer');
 
 const colors = ['blue', 'red', 'yellow', 'gray'];

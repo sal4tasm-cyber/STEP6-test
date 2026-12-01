@@ -50,10 +50,10 @@
         <input type="submit" value="送信" id="submit">
 
     <footer>
-        <p>横のボタンを押すとfooderの背景色が変わります</p>
-    </footer>
+        <p>横のボタンを押すとfooderの背景色が変わります。</p>
 
-    <button type="button" id="checkButton">押してみてね!</button>
+    <button type="button" id="checkButton">押してみてね！</button>
+</footer>
 </form>
 <script src = "style.js"></script>
 </body>
