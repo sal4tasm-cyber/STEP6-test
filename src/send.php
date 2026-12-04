@@ -45,6 +45,6 @@
         <li><a href="contact.php">お問い合わせフォームに戻る</a></li>
     </ul>
 </nav>
-</html>
 </body>
+</html>
 
